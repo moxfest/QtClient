@@ -1,0 +1,13 @@
+# Сборка
+/build/
+/bin/
+/obj/
+
+# Qt Creator
+*.pro.user
+*.qmake.stash
+*.qmake.cache
+
+# Система
+.DS_Store
+Thumbs.db
